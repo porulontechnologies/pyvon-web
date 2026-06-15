@@ -1,4 +1,4 @@
-﻿// Default content shown when database has no entry yet.
+// Default content shown when database has no entry yet.
 // Admin can override any field via the CMS panel.
 
 export const defaultContent = {

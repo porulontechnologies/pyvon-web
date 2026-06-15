@@ -1,5 +1,5 @@
-﻿{
-  "name": "Pyvon Tech-solutions",
+{
+  "name": "pyvon-solutions",
   "version": "1.0.0",
   "description": "Pyvon Tech — Battery Management System website (MERN + Supabase)",
   "private": true,

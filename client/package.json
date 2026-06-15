@@ -1,5 +1,5 @@
-﻿{
-  "name": "Pyvon Tech-client",
+{
+  "name": "pyvon-client",
   "version": "1.0.0",
   "private": true,
   "type": "module",

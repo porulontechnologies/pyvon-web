@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Battery, Activity, Zap, Shield, Settings, Wifi, ArrowRight, CheckCircle2, ChevronRight } from 'lucide-react';
 import { useContent } from '../context/ContentContext';

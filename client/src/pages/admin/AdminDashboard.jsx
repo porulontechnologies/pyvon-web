@@ -1,4 +1,4 @@
-﻿import { Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { FileText, MessageSquare, ArrowRight, Zap } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 
