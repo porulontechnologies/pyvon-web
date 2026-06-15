@@ -77,7 +77,6 @@ export default function Footer() {
           <div className="flex gap-6">
             <a href="#" className="hover:text-gray-300 transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-gray-300 transition-colors">Terms of Service</a>
-            <Link to="/admin" className="hover:text-gray-300 transition-colors">Admin</Link>
           </div>
         </div>
       </div>
