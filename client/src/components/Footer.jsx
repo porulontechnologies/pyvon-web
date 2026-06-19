@@ -58,7 +58,7 @@ export default function Footer() {
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-2">
                 <Mail className="w-4 h-4 mt-0.5 text-primary-400 shrink-0" />
-                <a href="mailto:hello@pyvontech.io" className="hover:text-primary-400 transition-colors">hello@pyvontech.io</a>
+                <a href="mailto:info@pyvontech.io" className="hover:text-primary-400 transition-colors">info@pyvontech.com</a>
               </li>
               <li className="flex items-start gap-2">
                 <Phone className="w-4 h-4 mt-0.5 text-primary-400 shrink-0" />
