@@ -62,11 +62,11 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <Phone className="w-4 h-4 mt-0.5 text-primary-400 shrink-0" />
-                <span>+1 (555) 012-3456</span>
+                <span>*Mobile No.* +91 9063616195</span>
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 mt-0.5 text-primary-400 shrink-0" />
-                <span>123 Innovation Drive, Suite 400<br />San Jose, CA 95110</span>
+                <span>Plot: #M42/1, Medical Devices Park, Sultanpur, Patancheru Rural,<br />Hyderabad – 502 319. Telangana, INDIA</span>
               </li>
             </ul>
           </div>
